@@ -1,0 +1,2 @@
+# SIGED.certificado-preparatoria-autenticacion-MOBM000526MBCRLRA1
+MOBM000526MBCRLRA1
